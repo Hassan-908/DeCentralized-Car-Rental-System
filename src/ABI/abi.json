@@ -1,0 +1,81 @@
+[
+  {
+  "anonymous": false,
+  "inputs": [
+    {
+    "indexed": true,
+    "internalType": "address",
+    "name": "renter",
+    "type": "address"
+    },
+    {
+    "indexed": false,
+    "internalType": "string",
+    "name": "carType",
+    "type": "string"
+    },
+    {
+    "indexed": false,
+    "internalType": "uint256",
+    "name": "pickUpDate",
+    "type": "uint256"
+    },
+    {
+    "indexed": false,
+    "internalType": "uint256",
+    "name": "dropOffDate",
+    "type": "uint256"
+    },
+    {
+    "indexed": false,
+    "internalType": "uint256",
+    "name": "pricePaid",
+    "type": "uint256"
+    }
+  ],
+  "name": "CarBooked",
+  "type": "event"
+  },
+  {
+  "inputs": [
+    {
+    "internalType": "string",
+    "name": "carType",
+    "type": "string"
+    },
+    {
+    "internalType": "uint256",
+    "name": "pickUpDate",
+    "type": "uint256"
+    },
+    {
+    "internalType": "uint256",
+    "name": "dropOffDate",
+    "type": "uint256"
+    }
+  ],
+  "name": "bookCar",
+  "outputs": [],
+  "stateMutability": "payable",
+  "type": "function"
+  },
+  {
+  "inputs": [
+    {
+    "internalType": "address",
+    "name": "",
+    "type": "address"
+    }
+  ],
+  "name": "bookings",
+  "outputs": [
+    {
+    "internalType": "string",
+    "name": "",
+    "type": "string"
+    }
+  ],
+  "stateMutability": "view",
+  "type": "function"
+  }
+]

@@ -1,0 +1,3 @@
+# This project is Node.js-based (React + Express + Hardhat).
+# Python requirements are not needed.
+# Dependencies are managed via package.json files in the project root and /backend.
